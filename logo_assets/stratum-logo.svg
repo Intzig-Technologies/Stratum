@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Stratum logo">
+  <defs>
+    <linearGradient id="monitoring" x1="58" y1="44" x2="427" y2="233" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3CE2C8"/>
+      <stop offset="1" stop-color="#14A9AC"/>
+    </linearGradient>
+    <linearGradient id="deployment" x2="100%" y2="100%">
+      <stop stop-color="#27CFB9"/>
+      <stop offset="1" stop-color="#119FA4"/>
+    </linearGradient>
+    <linearGradient id="training" x2="100%" y2="100%">
+      <stop stop-color="#1CBEAE"/>
+      <stop offset="1" stop-color="#0D929A"/>
+    </linearGradient>
+    <linearGradient id="model" x2="100%" y2="100%">
+      <stop stop-color="#14B1A5"/>
+      <stop offset="1" stop-color="#0A858D"/>
+    </linearGradient>
+    <linearGradient id="data" x2="100%" y2="100%">
+      <stop stop-color="#0FA398"/>
+      <stop offset="1" stop-color="#087780"/>
+    </linearGradient>
+    <path id="layer" d="M34 165 231 259q9 4 18 0l197-94q9-4 9 6v10q0 8-8 12l-198 95q-9 4-18 0L33 193q-8-4-8-12v-10q0-10 9-6Z"/>
+  </defs>
+  <g transform="translate(400 82)">
+    <use href="#layer" fill="url(#data)" transform="translate(0 150)"/>
+    <use href="#layer" fill="url(#model)" transform="translate(0 100)"/>
+    <use href="#layer" fill="url(#training)" transform="translate(0 50)"/>
+    <use href="#layer" fill="url(#deployment)"/>
+    <path fill="url(#monitoring)" d="M231 36q9-4 18 0l105 50-66 32q-5 2 0 5l18 9q4 2 8 0l68-33 65 31q12 6 0 12l-198 95q-9 4-18 0L33 142q-12-6 0-12Z"/>
+  </g>
+</svg>

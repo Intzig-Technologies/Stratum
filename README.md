@@ -1,2 +1,9 @@
-# Stratum
-Stratum is a AI and ML model life cycle manager. It manages entire devlopement, training, deployment and monitoring from a single CLI. It is completely built in Rust so its blazingly fast and occupies minimal memory. 
+<p align="center">
+  <img src="logo_assets/stratum-logo.svg" alt="Stratum logo" width="384">
+</p>
+
+<h1 align="center">Stratum</h1>
+
+<p align="center">Develop, train, deploy, and monitor AI and ML models from a single CLI.</p>
+
+Built in Rust for speed and a small memory footprint.
