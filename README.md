@@ -1,9 +1,7 @@
-<p align="center">
-  <img src="logo_assets/stratum-logo.svg" alt="Stratum logo" width="384">
-</p>
-
-<h1 align="center">Stratum</h1>
-
-<p align="center">Develop, train, deploy, and monitor AI and ML models from a single CLI.</p>
-
-Built in Rust for speed and a small memory footprint.
+   ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYAAAAAgCAYAAAAbrK/lAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAE/0lEQVR4nO2d3YLjIAiFk3n/d85edTfr+AcC52D9rmbaBBFRE0R7P89zXdd1Pc9z3fdd/fu6ruu+77+fvz8rr3/fU7umdu/7/5a8nvyWPrXr3nJ6snufSepb+7umj9Q+En1m7NPSv9S3lFu7ptS9Jrtnq1YZq/qMdBr5iIX8mm1H+pR1HNW3ZuuyjFY9R9eUdan93/qsVc7omhmda/qsjFc9nVpyRvqU1438f7asz3Wa8eSnVcma45RK1ejdJ2FVzuj+8ntteVb17dlUgpU+Xkj1s7KLlpG+Nf1mP5Pwuf++7yVZbzkaNP6luadnQwsfl8iwGisY+TUBfFgd5NEdd1T+aIa2Kmd3pB1pN3vV6u85QDzP85/86MFwpv286m8pV+KH5bU7+XBzAugRYYBII1uWhX468LBbT+ZKR4pE2y5svm41GM2GPTRyvWzGMvCi+7glqgng8I9WzI6F6CfECDkaNO1iqW9P1ko4QsusPXrhj94axiEHvyYA61e87LNldv0tOqRVpx7JYfMrSbw8yk+iB9jeG0drgfiQh+YicA9Jh4hcbPKQL1lLWGGHp+xVGMNJZcy9RZSfWMny8hPPdsns26zQhoC8OzjLwL06UZZ42C0q8wNBJj1nMvQy4J1wUUvxtHxbyRrmqtX3x6tzZzWSFKv0PuZOraljlvaPfHKfoeUHn/RPq5RKLTPlS1OwraktcFuuVzD3VSk/O3duC3aN7UrYyeFX8bDFKK7eunaW6MVatC9bl7+z/6tCQBEGaZURHSu3XLhkwjr327pMFiKyvCR5/Rly7NHt7F0+eoLTUtPbbQ1gdWdty8hssfKdnKEF227nHizJA1pQe1JQi9Teb1Qe8tATnJbqGkD5wYzxrK6xvA9FVmeQEJlxs4p350f752qmFNsEyZK0ECmPCVUaKDIElEU+Co967bwOIt2ghTwzynKC3C0NdNf+7E26NFC2cARbfBz9hNpjNqc+EukxF0j71rKALFIZUaGiLKweoOeBVTaYWwjIazHLY8BdGZRWd6+yDYg1LCdLqawM9pmB+XwcpoFNS+T6EoO9rHRQhYAsQGfXSFLvZuVorv2mlDV0DvsOoN84kSFilC9YvXWhmVoEPshgc4YzYNpgHa6yWgNg87dvIFOf6vmHWQhoB6xCQN/AN6xPlGjCVSN5DDIyg+qnmcYHqY+4hYCsjkjwAhECsiCTMyLwTgFE2z8ieYG176ImwJ0n3nQ7gbPIl6I56KoGW73eROi2+z6AHfregQf3XwRDZ/vMykc7Pbr8CNCDpwa2dslow+yw+YAWyCJwlhP30B0LXX4PdOYJkqh2YW7/w764hYBWO7t3h4g+VC6KM5DkJNqPkG/mx0cxhB4Gx97IbPqxTSQl7PpFgbbDt5ePgG2ssMR9DWBXvI+r1sK8CSe738ymhu581r4FWVOwd7B9ifuPwu9K63yQnv0yZsFc12nvD7N28Dyzf/XoETY0CSUsO4J34GvfABCNKcm9Rp46eeBE2u+0uf6r/dv7LRS9XsI8/klPTHU7Dnq1kdh/eINdv2yciYsH1rZg1YsJ6cTu9gbAPoB5ZikhHdXD7hFtyZr1xXaAHTol16Lva+vAshM4629upDoMLnojGFo289MNs26zaNtEc2SI1wBhKRf1wy0z36+ScexAPWTRHgXhDVsd0E92ljDoUEOqF9tucQZmBnf02//u50FZ8gf5yTVtfvF7OwAAAABJRU5ErkJggg==)  
+   
+**Stratum**  
+Develop, train, deploy, and monitor AI and ML models from a single CLI.  
+Built in Rust for speed and a small memory footprint.  
+   
+Intzig Technologies is forever indebted to the contributors and maintainers.  
